@@ -1,0 +1,16 @@
+{
+  "name": "自分の取扱説明書",
+  "short_name": "取説",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#33475b",
+  "theme_color": "#33475b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

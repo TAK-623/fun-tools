@@ -1,0 +1,5 @@
+/* 自分の取扱説明書 */
+.wide { width: 100%; padding: 14px; margin: 6px 0; } .q { font-size: 21px; margin: 6px 0 14px; }
+.options { display: grid; gap: 10px; margin-bottom: 20px; } .options button { padding: 16px; text-align: left; }
+.progress { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; } .progress i { display: block; height: 100%; background: var(--accent); }
+canvas { touch-action: auto; border-radius: 4px; box-shadow: 0 6px 18px #0003; }

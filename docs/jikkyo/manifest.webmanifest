@@ -1,0 +1,16 @@
+{
+  "name": "人生の実況中継",
+  "short_name": "実況中継",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#a02020",
+  "theme_color": "#a02020",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+/* どうでもいい賞状 */
+.wide { width: 100%; padding: 14px; } .chip { padding: 5px 10px; font-size: 13px; border-radius: 16px; } .sub { font-size: 16px; margin: 20px 0 8px; }
+canvas { touch-action: auto; border-radius: 4px; box-shadow: 0 6px 18px #0003; }
+.wall { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 14px; border-radius: 12px; background: repeating-linear-gradient(90deg, #b99b73 0 40px, #b3946b 40px 42px); } .wall canvas { cursor: pointer; } .wall p { grid-column: 1/-1; margin: 0; color: #2b2115; }
